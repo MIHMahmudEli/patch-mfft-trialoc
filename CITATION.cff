@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below. The reference to the paper will be added on publication."
+title: "Patch-MFFT and TriaLoc: code for detecting and localizing image edits under dataset shortcuts"
+type: software
+license: MIT
+repository-code: "https://github.com/MIHMahmudEli/patch-mfft-trialoc"
+url: "https://huggingface.co/MohsinElis/patch-mfft-trialoc"
+authors:
+  - given-names: Mohsin Ibna
+    family-names: Hossain
+    orcid: "https://orcid.org/0009-0003-9123-9040"
+  - given-names: Tasnim Bari
+    family-names: Jenny
+    orcid: "https://orcid.org/0009-0003-5206-1657"
+  - given-names: Md. Owafeeuzzaman
+    family-names: Patwary
+    orcid: "https://orcid.org/0009-0005-8338-2415"
+  - given-names: Md. Reazul
+    family-names: Islam
+    orcid: "https://orcid.org/0009-0003-7481-5982"
+  - given-names: Tze Hui
+    family-names: Liew
+    orcid: "https://orcid.org/0000-0001-5069-8441"
+keywords:
+  - image forensics
+  - image manipulation localization
+  - AI-generated image detection
+  - shortcut learning
+  - evaluation protocol

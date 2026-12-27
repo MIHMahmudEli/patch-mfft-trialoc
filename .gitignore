@@ -1,0 +1,14 @@
+# Downloaded and generated files (recreate with: python analysis/reproduce.py)
+/results_v2/
+/results_v3/
+/tables/
+/figures/
+/analysis/*.json
+
+__pycache__/
+*.py[cod]
+.env
+.venv/
+*.pt
+*.ckpt
+.DS_Store

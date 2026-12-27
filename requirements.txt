@@ -1,0 +1,13 @@
+# Analysis (reproduces all tables, numbers and figures from the public result files; tested with Python 3.15)
+numpy>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.9
+huggingface_hub>=0.24
+requests>=2.31
+
+# Training and evaluation (run with Python 3.13, PyTorch 2.11 + CUDA 13.0 on one NVIDIA T4 GPU)
+torch>=2.4
+torchvision>=0.19
+open_clip_torch
+pillow>=10
